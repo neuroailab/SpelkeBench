@@ -184,19 +184,3 @@ This will:
 | `--split_num` | Current split index |
 
 ---
-
-## Citation
-
-If you use SpelkeBench in your research, please cite:
-
-```bibtex
-@misc{venkatesh2025discoveringusingspelkesegments,
-      title={Discovering and using Spelke segments}, 
-      author={Rahul Venkatesh and Klemen Kotar and Lilian Naing Chen and Seungwoo Kim and Luca Thomas Wheeler and Jared Watrous and Ashley Xu and Gia Ancone and Wanhee Lee and Honglin Chen and Daniel Bear and Stefan Stojanov and Daniel Yamins},
-      year={2025},
-      eprint={2507.16038},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2507.16038}, 
-}
-```
